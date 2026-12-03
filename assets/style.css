@@ -1,0 +1,13 @@
+body{font-family:sans-serif;margin:0;background:#14161a;color:#e8e8e8}
+a{color:#8ab4ff}.site-header{background:#1d2026;padding:12px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.site-header a{color:#fff;text-decoration:none;font-weight:bold}
+.site-header nav a{font-weight:normal;margin-right:8px}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:#1d2026;border-radius:8px;padding:10px}
+.card h3{font-size:15px;margin:8px 0 4px}
+.meta{font-size:12px;color:#b9bec9}
+table{border-collapse:collapse}th,td{border:1px solid #333;padding:6px 10px;text-align:left}
+footer{max-width:1100px;margin:24px auto;padding:16px;font-size:12px;color:#9aa0ad}
+.pager{margin:16px 0}.pager a{margin-right:12px}
+ul.cloud{line-height:2}
