@@ -248,6 +248,18 @@ table.info{width:100%;border-collapse:collapse;background:var(--surface);border:
 table.info th,table.info td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:left;font-size:14.5px;vertical-align:top}
 table.info tr:last-child th,table.info tr:last-child td{border-bottom:none}
 table.info th{width:118px;background:var(--surface2);color:var(--muted);font-weight:700;white-space:nowrap}
+.sticky-cta{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  background:rgba(13,14,19,.95);backdrop-filter:blur(8px);
+  border-top:1px solid var(--line2);padding:10px 16px;
+  display:flex;align-items:center;gap:14px;
+}
+.sticky-cta .sc-title{
+  flex:1;font-size:13px;color:var(--muted);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.sticky-cta .sc-price{font-size:19px;font-weight:900;color:var(--gold);white-space:nowrap}
+.sticky-cta .cta{margin:0;padding:11px 22px;font-size:15px;flex:0 0 auto}
 
 /* ===== age gate ===== */
 .gate-wrap{min-height:82vh;display:flex;align-items:center;justify-content:center;padding:30px 16px}
@@ -287,6 +299,8 @@ table.info th{width:118px;background:var(--surface2);color:var(--muted);font-wei
   .card-title{font-size:13.5px}
   .footer-inner{grid-template-columns:1fr}
   .cta{display:block;text-align:center}
+  .sticky-cta .sc-title{display:none}
+  .sticky-cta .cta{display:inline-block}
   .movie-player{padding:6px}
   .digest-band .btn{margin-left:0}
   table.info th{width:92px}
