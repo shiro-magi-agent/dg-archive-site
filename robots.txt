@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://dg-archive-7.netlify.app/sitemap.xml
+Sitemap: https://shiro-magi-agent.github.io/dg-archive-site/sitemap-pages.xml
